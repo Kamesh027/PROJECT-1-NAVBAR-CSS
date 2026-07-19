@@ -1,21 +1,43 @@
-import React from 'react'
-import './Home.css'
-const Home = () => {
+import SkipLink from './SkipLink';
+import UrgencyBar from '../component/UrgencyBar';
+import Header from '../component/Header';
+import Hero from '../component/Hero';
+import StatsStrip from '../component/StatsStrip';
+import WhyChoose from '../component/WhyChoose';
+import AboutInstructor from '../component/AboutInstructor';
+import Curriculum from '../component/Curriculum';
+import BundleIncluded from '../component/BundleIncluded';
+import Testimonials from '../component/Testimonials';
+import ReviewsShowcase from '../component/ReviewsShowcase';
+import Pricing from '../component/Pricing';
+import FAQ from '../component/FAQ';
+import FinalCTA from '../component/FinalCTA';
+import Footer from '../component/Footer';
+import EnrollmentToast from '../component/EnrollmentToast';
+
+function Home() {
   return (
     <>
-      <div className='main'>
-        <p className='fon'> Welcome To Your Portfolio😊</p>
-      
-      <div>
-        <img className='hmImage'
-         src='https://images.unsplash.com/photo-1586368395174-63c01048d855?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxzZWFyY2h8MTB8fGJlYXJkfGVufDB8fDB8fA%3D%3D&auto=format&fit=crop&w=400&q=60' 
-         />
-      </div>
-      </div>
-      
+      <SkipLink />
+      <main id="main" className="overflow-x-clip">
+        <UrgencyBar />
+        <Header />
+        <Hero />
+        <StatsStrip />
+        <WhyChoose />
+        <AboutInstructor />
+        <Curriculum />
+        <BundleIncluded />
+        <Testimonials />
+        <ReviewsShowcase />
+        <Pricing />
+        <FAQ />
+        <FinalCTA />
+        <Footer />
+        <EnrollmentToast />
+      </main>
     </>
-
-  )
+  );
 }
 
-export default Home
+export default Home;
